@@ -1,4 +1,5 @@
 #include <iostream>
+feature
 void main(){
   printf("hello world");
   printf("hello2world");
